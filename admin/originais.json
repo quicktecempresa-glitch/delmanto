@@ -1,0 +1,92 @@
+{
+  "obra-1": {
+    "title": "Leis Penais Especiais Comentadas",
+    "author": "Roberto Delmanto, Roberto Delmanto Junior e Fabio M. de Almeida Delmanto",
+    "edition": "4ª edição · Saraiva Jur · 2025",
+    "description": "Comentários à legislação penal especial, com doutrina e jurisprudência. Entre os temas desta edição estão os crimes contra o mercado de capitais e os crimes de preconceito.",
+    "cover": "leis-4.png",
+    "summary": "Roberto Delmanto, Roberto Delmanto Junior e Fabio M. de Almeida Delmanto comentam a legislação penal especial.",
+    "slot": 1,
+    "published": true
+  },
+  "obra-2": {
+    "title": "Defesas que Fiz no Júri",
+    "author": "Dante Delmanto",
+    "edition": "8ª edição · Saraiva Jur · 2024",
+    "description": "Em relatos de suas próprias defesas, Dante Delmanto reconstitui os debates em plenário e os argumentos que levou aos jurados.",
+    "cover": "defesas-8.png",
+    "summary": "Dante Delmanto reconstitui casos que defendeu no plenário e os argumentos que apresentou aos jurados.",
+    "slot": 2,
+    "published": true
+  },
+  "obra-3": {
+    "title": "Código Penal Comentado",
+    "author": "Celso Delmanto, Roberto Delmanto, Roberto Delmanto Junior e Fabio Delmanto",
+    "edition": "",
+    "description": "Comentários aos dispositivos do Código Penal, acompanhados de jurisprudência. A obra começou com Celso e recebeu atualizações das gerações seguintes.",
+    "cover": "codigo.jpg",
+    "summary": "",
+    "slot": 0,
+    "published": true
+  },
+  "obra-4": {
+    "title": "As Modalidades de Prisão Provisória e seu Prazo de Duração",
+    "author": "Roberto Delmanto Junior",
+    "edition": "",
+    "description": "Pesquisa sobre prisão cautelar, duração do processo e tratamento do acusado preso.",
+    "cover": "obra-5.jpg",
+    "summary": "",
+    "slot": 0,
+    "published": true
+  },
+  "obra-5": {
+    "title": "Momentos de Paraíso",
+    "author": "Roberto Delmanto",
+    "edition": "",
+    "description": "Memórias de um criminalista em crônicas sobre a convivência com os personagens da advocacia.",
+    "cover": "obra-7.jpg",
+    "summary": "",
+    "slot": 0,
+    "published": true
+  },
+  "obra-6": {
+    "title": "Inatividade no Processo Penal Brasileiro",
+    "author": "Roberto Delmanto Junior",
+    "edition": "",
+    "description": "Estudo sobre a inatividade dos sujeitos processuais e suas consequências no processo penal.",
+    "cover": "obra-8.jpg",
+    "summary": "",
+    "slot": 0,
+    "published": true
+  },
+  "obra-7": {
+    "title": "Causos Criminais",
+    "author": "Roberto Delmanto",
+    "edition": "",
+    "description": "Crônicas em que o autor recupera episódios e personagens de sua experiência profissional.",
+    "cover": "obra-9.jpg",
+    "summary": "",
+    "slot": 0,
+    "published": true
+  },
+  "obra-8": {
+    "title": "Medidas Substitutivas e Alternativas à Prisão Cautelar",
+    "author": "Fabio Machado de Almeida Delmanto",
+    "edition": "",
+    "description": "Estudo das medidas cautelares que podem substituir a prisão no curso do processo.",
+    "cover": "obra-10.jpg",
+    "summary": "",
+    "slot": 0,
+    "published": true
+  },
+  "obra-9": {
+    "title": "A Antessala da Esperança",
+    "author": "Roberto Delmanto",
+    "edition": "",
+    "description": "Crônicas forenses sobre a relação entre advogados e clientes e as histórias que chegam à sala de espera.",
+    "cover": "obra-11.jpg",
+    "summary": "",
+    "slot": 0,
+    "published": true
+  }
+}
